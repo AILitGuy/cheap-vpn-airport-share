@@ -5,7 +5,7 @@
 ---
 
 #### giffgaff 大规模封号，携号转网 Lebara ，Lebara 5折优惠
-教程 [https://npcnblog.blogspot.com/2027/08/giffgafflebara.html](https://npcnblog.blogspot.com/2027/08/giffgafflebara.html)，
+教程 [https://npcnblog.blogspot.com/2027/08/giffgafflebara.html](https://npcnblog.blogspot.com/2026/08/giffgafflebara.html)，
 
 #### 如若你不希望与本仓库失联，请点一下右上角  **star**⭐  并  **fork**🔱  本仓库。
 #### 防止仓库被封，建议同时收藏本仓库和网站，并加入TG频道
