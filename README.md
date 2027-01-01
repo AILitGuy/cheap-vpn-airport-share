@@ -70,7 +70,8 @@
 
 免费VPN机场订阅
 
-`https://jc.bb6.cc.cd/api/merge?url=https%3A%2F%2Fghfast.top%2Fhttps%3A%2F%2Fraw.githubusercontent.com%2Fpeasoft%2FNoMoreWalls%2Fmaster%2Flist.meta.yml`
+`https://api.baibaizy.cv/05f2193837055732dfe1d6ff2c7f00f7`
+`https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml`
 
 ---
 
